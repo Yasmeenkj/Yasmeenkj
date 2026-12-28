@@ -98,76 +98,108 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 ---
 
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
+<p align="center">Things I've been building, experimenting with and learning from.</p>
 
-### 01. SupportPilot AI — Intelligent Customer Support Platform
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An AI-powered customer support platform designed to automate ticket handling and improve customer support workflows.
+<h3>🤖 SupportPilot AI</h3>
 
-**Key highlights**
+<p>AI-powered customer support platform with intelligent ticket classification and automated responses.</p>
 
-- AI-powered ticket classification
-- Automatic priority and sentiment detection
-- Context-aware AI reply generation
-- Retrieval-Augmented Generation (RAG)
-- Semantic knowledge retrieval using ChromaDB
-- Local LLM integration using Ollama
-- Ticket analytics and conversation history
+<strong>Highlights</strong>
+<ul>
+<li>AI ticket classification</li>
+<li>Priority and sentiment detection</li>
+<li>Context-aware AI replies</li>
+<li>RAG-powered knowledge retrieval</li>
+<li>Conversation history and analytics</li>
+</ul>
 
-**Tech Stack:** Python, FastAPI, PostgreSQL, ChromaDB, Ollama, JavaScript.
+<strong>Stack:</strong> Python · FastAPI · PostgreSQL · ChromaDB · Ollama
 
-🔗 [Explore Repository](https://github.com/Yasmeenkj/SupportPilot-AI)
+<p>
+<a href="https://github.com/Yasmeenkj/SupportPilot-AI">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
 
----
+</td>
+<td width="50%" valign="top">
 
-### 02. DocuMind — Smart Document Assistant
+<h3>📚 DocuMind</h3>
 
-An AI-powered document assistant that helps users interact with uploaded documents through natural language questions.
+<p>Smart document assistant that answers natural language questions using uploaded documents.</p>
 
-**Key highlights**
+<strong>Highlights</strong>
+<ul>
+<li>PDF, DOCX and TXT support</li>
+<li>Semantic document search</li>
+<li>RAG-based question answering</li>
+<li>Local AI model integration</li>
+<li>Context-grounded responses</li>
+</ul>
 
-- Document upload and processing
-- Semantic document search
-- Retrieval-Augmented Generation
-- Local AI model integration
-- Context-based question answering
+<strong>Stack:</strong> Python · FastAPI · ChromaDB · Ollama · Qwen 2.5
 
-**Tech Stack:** Python, FastAPI, ChromaDB, Ollama, Qwen 2.5, Nomic Embeddings.
+<p>
+<a href="https://github.com/Yasmeenkj/DocuMind-Smart-Document-Assistant">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
 
-🔗 [Explore Repository](https://github.com/Yasmeenkj/DocuMind-Smart-Document-Assistant)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+<h3>📌 Internship Application Tracker</h3>
 
-### 03. Internship Application Tracker
+<p>A Python-based application for organizing and tracking internship applications.</p>
 
-A Python-based project focused on organizing and tracking internship applications.
+<strong>Highlights</strong>
+<ul>
+<li>Application management</li>
+<li>Structured tracking</li>
+<li>Personal workflow organization</li>
+</ul>
 
-**Project focus**
+<strong>Stack:</strong> Python
 
-- Internship application management
-- Structured application tracking
-- Personal organization and workflow management
+<p>
+<a href="https://github.com/Yasmeenkj/Internship-Application-Tracker">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
 
-**Tech Stack:** Python.
+</td>
+<td width="50%" valign="top">
 
-🔗 [Explore Repository](https://github.com/Yasmeenkj/Internship-Application-Tracker)
+<h3>🌐 Personal Portfolio</h3>
 
----
+<p>My personal website showcasing my technical journey, projects and professional interests.</p>
 
-### 04. Personal Portfolio Website
+<strong>Highlights</strong>
+<ul>
+<li>Personal introduction</li>
+<li>Technical skills</li>
+<li>Project showcase</li>
+<li>Professional presence</li>
+</ul>
 
-My personal portfolio website showcasing my technical journey, projects, skills and professional interests.
+<strong>Stack:</strong> HTML · CSS
 
-**Project focus**
+<p>
+<a href="https://github.com/Yasmeenkj/yasmeen-portfolio">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+</p>
 
-- Personal introduction
-- Technical skills showcase
-- Project presentation
-- Professional portfolio presence
-
-**Tech Stack:** HTML, CSS.
-
-🔗 [Explore Repository](https://github.com/Yasmeenkj/yasmeen-portfolio)
+</td>
+</tr>
+</table>
 
 ---
 
