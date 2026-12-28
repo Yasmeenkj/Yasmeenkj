@@ -1,17 +1,18 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080b0a,100:145c43&height=180&section=header&text=YASMEEN&fontSize=55&fontColor=63D6A0&fontAlignY=45&desc=ASPIRING%20AI%2FML%20ENGINEER&descSize=16&descColor=D7BD82&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,35:17152E,70:26345C,100:9B7CFF&height=210&section=header&text=YASMEEN&fontSize=58&fontColor=E5C98B&fontAlignY=38&desc=ASPIRING%20AI%2FML%20ENGINEER&descSize=17&descColor=C9D1F0&descAlignY=62" width="100%" />
 
 <br/>
 
 <h3>Building intelligent applications. Exploring what's possible with AI.</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=63D6A0&center=true&vCenter=true&width=600&lines=Generative+AI+Enthusiast;Exploring+AI+Agents;Building+RAG+Applications;Learning+by+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=9B7CFF&center=true&vCenter=true&width=600&lines=Generative+AI+Enthusiast;Exploring+AI+Agents;Building+RAG+Applications;Learning+by+Building" />
 
 <br/><br/>
 
 <a href="https://github.com/Yasmeenkj">
-<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-9B7CFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -34,14 +35,14 @@ I believe in learning by building, experimenting with new technologies and solvi
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🎯 My Mission
 
 Building practical AI-powered applications and growing my skills in AI/ML engineering.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 Currently Exploring
 
@@ -77,17 +78,17 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 <h3>🤖 AI & Machine Learning</h3>
 
 <p>
-<img src="https://img.shields.io/badge/Generative%20AI-Exploring-63D6A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-Applications-145c43?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Agents-Learning-D7BD82?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-9B7CFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-Applications-26345C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-Learning-E5C98B?style=for-the-badge&labelColor=17152E"/>
 </p>
 
 <h3>⚙️ Backend & Databases</h3>
 
 <p>
 <img src="https://skillicons.dev/icons?i=fastapi,postgres" />
-<img src="https://img.shields.io/badge/Ollama-Local%20LLMs-black?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-63D6A0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Ollama-Local%20LLMs-17152E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-9B7CFF?style=for-the-badge"/>
 </p>
 
 <h3>🔧 Development Tools</h3>
@@ -122,7 +123,7 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 <p>
 <a href="https://github.com/Yasmeenkj/SupportPilot-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7CFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -146,7 +147,7 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 <p>
 <a href="https://github.com/Yasmeenkj/DocuMind-Smart-Document-Assistant">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7CFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -170,7 +171,7 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 <p>
 <a href="https://github.com/Yasmeenkj/Internship-Application-Tracker">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7CFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -193,7 +194,7 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 <p>
 <a href="https://github.com/Yasmeenkj/yasmeen-portfolio">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-9B7CFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -207,13 +208,13 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yasmeenkj&show_icons=true&theme=transparent&title_color=63D6A0&icon_color=D7BD82&text_color=ffffff&border_color=145c43" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yasmeenkj&show_icons=true&theme=transparent&title_color=9B7CFF&icon_color=E5C98B&text_color=C9D1F0&border_color=26345C" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmeenkj&layout=compact&theme=transparent&title_color=63D6A0&text_color=ffffff&border_color=145c43" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmeenkj&layout=compact&theme=transparent&title_color=9B7CFF&text_color=C9D1F0&border_color=26345C" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Yasmeenkj&theme=transparent&ring=63D6A0&fire=D7BD82&currStreakLabel=63D6A0&sideLabels=ffffff&dates=aaaaaa&border=145c43" />
+<img width="70%" src="https://streak-stats.demolab.com?user=Yasmeenkj&theme=transparent&ring=9B7CFF&fire=E5C98B&currStreakLabel=9B7CFF&sideLabels=C9D1F0&dates=8993B0&border=26345C" />
 
 </div>
 
@@ -222,7 +223,7 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 <h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/63d6a0/Yasmeenkj" width="95%" alt="GitHub contribution graph"/>
+<img src="https://ghchart.rshah.org/9b7cff/Yasmeenkj" width="95%" alt="GitHub contribution graph"/>
 </p>
 
 ---
@@ -261,7 +262,7 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 <p align="center">
 <a href="https://github.com/Yasmeenkj">
-<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-9B7CFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
 
@@ -269,10 +270,10 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 <i>"Learn continuously. Build boldly. Grow with technology."</i>
 </p>
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:145c43,100:080b0a&height=100&section=footer"/>
-</p>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B7CFF,50:17152E,100:080B16&height=120&section=footer"/>
+</div>
 
 <p align="center">
-💚 Thanks for visiting my profile!
+✨ Thanks for visiting my profile!
 </p>
