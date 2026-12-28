@@ -1,17 +1,20 @@
+<div align="center">
 
-# ✨ Hey there! I'm Yasmeen
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080b0a,100:145c43&height=180&section=header&text=YASMEEN&fontSize=55&fontColor=63D6A0&fontAlignY=45&desc=ASPIRING%20AI%2FML%20ENGINEER&descSize=16&descColor=D7BD82&descAlignY=70" width="100%" />
 
-<h3 align="center">Aspiring AI/ML Engineer | Generative AI | AI Agents</h3>
+<br/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=63D6A0&center=true&vCenter=true&width=650&lines=Building+Intelligent+Applications;Exploring+Generative+AI;Learning+AI+Agents;Turning+Ideas+Into+Projects" alt="Typing SVG" />
-</p>
+<h3>Building intelligent applications. Exploring what's possible with AI.</h3>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-63D6A0?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-D7BD82?style=flat-square" />
-  <img src="https://img.shields.io/badge/Student-B.Tech%20IT-63D6A0?style=flat-square" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=63D6A0&center=true&vCenter=true&width=600&lines=Generative+AI+Enthusiast;Exploring+AI+Agents;Building+RAG+Applications;Learning+by+Building" />
+
+<br/><br/>
+
+<a href="https://github.com/Yasmeenkj">
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
 
 ---
 
