@@ -18,18 +18,51 @@
 
 ---
 
-## 👩‍💻 About Me
+<h2>👩‍💻 About Me</h2>
 
-I'm a B.Tech Information Technology student passionate about Artificial Intelligence, Machine Learning, and building technology that solves real-world problems.
+<p>
+I'm a B.Tech Information Technology student passionate about Artificial Intelligence, Machine Learning and building intelligent applications.
+</p>
 
-I enjoy developing practical applications, experimenting with AI models, and exploring intelligent automation.
+<p>
+I believe in learning by building, experimenting with new technologies and solving practical problems through code.
+</p>
 
-- 🎓 B.Tech in Information Technology
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🧠 Exploring Generative AI, RAG and AI Agents
-- 💻 Building full-stack and AI-powered applications
-- 🌱 Continuously learning and improving my technical skills
-- 🎯 Aspiring to grow as an AI/ML Engineer
+---
+
+<h2>🚀 Building in Public</h2>
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎯 My Mission
+
+Building practical AI-powered applications and growing my skills in AI/ML engineering.
+
+</td>
+<td width="50%">
+
+### 🧠 Currently Exploring
+
+- Generative AI
+- Retrieval-Augmented Generation
+- AI Agents
+- Intelligent Automation
+
+</td>
+</tr>
+</table>
+
+<h2>⚡ What I'm Shipping</h2>
+
+- **SupportPilot AI** — Intelligent customer support platform.
+- **DocuMind** — Smart document assistant powered by RAG.
+- **Developer Portfolio** — Showcasing my technical journey.
+
+<p align="center">
+<i>Learn continuously. Build consistently. Improve every day.</i>
+</p>
 
 ---
 
