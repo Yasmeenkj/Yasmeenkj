@@ -203,17 +203,26 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Yasmeenkj&show_icons=true&theme=transparent&title_color=63D6A0&icon_color=D7BD82&text_color=ffffff&border_color=145c43" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmeenkj&layout=compact&theme=transparent&title_color=63D6A0&text_color=ffffff&border_color=145c43" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Yasmeenkj&theme=transparent&ring=63D6A0&fire=D7BD82&currStreakLabel=63D6A0&sideLabels=ffffff&dates=aaaaaa&border=145c43" />
+
+</div>
+
+---
+
+<h2 align="center">🐍 Contribution Activity</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yasmeenkj&show_icons=true&theme=transparent&title_color=63D6A0&icon_color=D7BD82&text_color=ffffff&border_color=63D6A0" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yasmeenkj&layout=compact&theme=transparent&title_color=63D6A0&text_color=ffffff&border_color=63D6A0" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yasmeenkj&theme=transparent&ring=63D6A0&fire=D7BD82&currStreakLabel=63D6A0&sideLabels=ffffff&dates=aaaaaa&border=63D6A0" />
+  <img src="https://ghchart.rshah.org/63d6a0/Yasmeenkj" width="95%" alt="GitHub contribution graph"/>
 </p>
 
 ---
