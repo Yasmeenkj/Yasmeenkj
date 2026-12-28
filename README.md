@@ -66,26 +66,34 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 ---
 
-## 🛠️ Technologies & Tools
+<h2>🛠️ Tech Stack & Tools</h2>
 
-### Programming Languages
+<h3>💻 Programming Languages</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
 </p>
 
-### AI & Backend Development
+<h3>🤖 AI & Machine Learning</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi" />
-  <img src="https://img.shields.io/badge/Ollama-Local%20LLMs-black?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-63D6A0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-63D6A0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-Applications-145c43?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20Agents-Learning-D7BD82?style=for-the-badge"/>
 </p>
 
-### Databases & Development Tools
+<h3>⚙️ Backend & Databases</h3>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=fastapi,postgres" />
+<img src="https://img.shields.io/badge/Ollama-Local%20LLMs-black?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-63D6A0?style=for-the-badge"/>
+</p>
+
+<h3>🔧 Development Tools</h3>
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
