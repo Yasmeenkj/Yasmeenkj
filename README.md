@@ -227,28 +227,52 @@ Building practical AI-powered applications and growing my skills in AI/ML engine
 
 ---
 
-## 🌱 My Current Focus
+<h2 align="center">🌱 What I'm Focused On</h2>
 
-- Generative AI applications
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Learning
+
+- Generative AI
 - Retrieval-Augmented Generation
-- AI Agents and intelligent automation
-- Python backend development
-- Building practical AI/ML projects
+- AI Agents
+- LLM application development
+- Intelligent automation
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Building
+
+- AI-powered applications
+- Intelligent backend systems
+- Practical RAG workflows
+- Projects that solve real problems
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🤝 Let's Connect
+<h2 align="center">🤝 Let's Connect</h2>
 
 <p align="center">
-  <a href="https://github.com/Yasmeenkj">
-    <img src="https://img.shields.io/badge/GitHub-Yasmeenkj-63D6A0?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
+<a href="https://github.com/Yasmeenkj">
+<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-63D6A0?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 </p>
 
 <p align="center">
-  <i>"Building. Learning. Experimenting. Growing in AI."</i>
+<i>"Learn continuously. Build boldly. Grow with technology."</i>
 </p>
 
 <p align="center">
-  💚 Thanks for visiting my profile!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:145c43,100:080b0a&height=100&section=footer"/>
+</p>
+
+<p align="center">
+💚 Thanks for visiting my profile!
 </p>
